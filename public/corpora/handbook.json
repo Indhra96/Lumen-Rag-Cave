@@ -1,0 +1,12 @@
+{
+  "id": "handbook",
+  "title": "The Northstar Handbook",
+  "subtitle": "A fictional company, real retrieval lessons",
+  "text": "WELCOME TO NORTHSTAR\nNorthstar is a fictional remote-first design studio. Our working week runs Monday through Thursday, with Friday reserved for optional learning and independent projects.\n\nTIME OFF\nEvery teammate receives 25 days of paid time off per year. Request leave at least two weeks in advance in the Compass calendar. For unexpected illness, notify your team lead as soon as possible; no advance request is required.\n\nREMOTE WORK\nEmployees may work from anywhere within four hours of their team's core time zone. Core collaboration hours are 10:00 to 14:00 UTC. Northstar provides a one-time home office budget of 800 dollars for a desk, chair, or monitor.\n\nSECURITY\nUse a hardware security key for company accounts. Report a suspected security incident to the security team within one hour. Never share customer files through a personal email account.\n\nLEARNING\nEvery employee has an annual learning allowance of 1200 dollars. Books, workshops, and conferences are eligible. Ask your manager for approval before registering for a conference.\n\nTRAVEL\nBook rail travel when the journey is under five hours. For other approved trips, choose economy flights. Submit receipts within thirty days of returning.\n\nFAMILY LEAVE\nNew parents receive sixteen weeks of paid parental leave. Leave can begin up to four weeks before the expected arrival. Contact the people team to make a plan.",
+  "eval": [
+    { "question": "How many days of paid time off do teammates receive?", "evidence": ["25 days of paid time off"] },
+    { "question": "What are Northstar's core collaboration hours?", "evidence": ["10:00 to 14:00 UTC"] },
+    { "question": "How quickly should a security incident be reported?", "evidence": ["within one hour"] },
+    { "question": "What is the annual learning allowance?", "evidence": ["annual learning allowance of 1200 dollars"] }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "mission",
+  "title": "The Aster Mission",
+  "subtitle": "Dispatches from a fictional deep-space crew",
+  "text": "MISSION ASTER: FLIGHT LOG\nDay 01. The Aster launched from the lunar station with a crew of four and a cargo of scientific instruments. Commander Imani Vale confirmed all navigation systems were nominal.\n\nDay 18. The crew calibrated the spectrometer using a reference lamp. The instrument will analyze ice samples from the moon Pelion. The calibration took three hours.\n\nDay 42. A micrometeorite damaged the port radiator. Engineer Sato isolated the affected coolant loop and restored thermal control using the backup radiator. No crew members were injured.\n\nDay 57. A communication delay of eleven minutes made live conversation with Earth impossible. The crew switched to daily recorded messages and followed the preapproved science schedule.\n\nDay 81. Aster entered orbit around Pelion. The landing team collected six ice cores from the northern basin. Each core was sealed in a sterile container and stored at minus 80 degrees Celsius.\n\nDay 94. Analysis found complex organic molecules in two ice cores. The finding is not evidence of life; the team requested additional laboratory tests on Earth.\n\nDay 110. The crew departed Pelion and began the return journey. Their expected arrival at the lunar station was day 240.",
+  "eval": [
+    { "question": "Who restored thermal control after the radiator damage?", "evidence": ["Engineer Sato isolated"] },
+    { "question": "How many ice cores did the team collect?", "evidence": ["six ice cores"] },
+    { "question": "What caused the crew to use recorded messages?", "evidence": ["communication delay of eleven minutes"] },
+    { "question": "What did analysis find in the ice cores?", "evidence": ["complex organic molecules"] }
+  ]
+}

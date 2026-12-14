@@ -1,0 +1,12 @@
+{
+  "id": "cookbook",
+  "title": "The Lantern Cookbook",
+  "subtitle": "Small recipes for a brighter kitchen",
+  "text": "LEMON LENTIL SOUP\nRinse one cup of red lentils. Simmer them in four cups of vegetable stock for twenty minutes. Stir in lemon juice, cumin, and a handful of spinach just before serving.\n\nCRISPY POTATOES\nCut potatoes into small cubes and toss them with olive oil and salt. Roast at 220 degrees Celsius for thirty-five minutes, turning once. Finish with chopped rosemary.\n\nMUSHROOM TOAST\nCook sliced mushrooms in a hot pan until browned. Add garlic and thyme, then spoon the mushrooms onto toasted sourdough. A squeeze of lemon balances the rich flavor.\n\nTOMATO BEAN STEW\nSoften an onion in olive oil. Add canned tomatoes, white beans, smoked paprika, and a splash of water. Simmer for fifteen minutes and serve with crusty bread.\n\nAPPLE OAT CRUMBLE\nSlice three apples into a baking dish. Mix rolled oats, flour, cinnamon, and butter for the topping. Bake at 180 degrees Celsius for thirty minutes until golden.\n\nHERB YOGURT SAUCE\nCombine plain yogurt with chopped parsley, mint, lemon zest, and a pinch of salt. Chill the sauce for ten minutes. Serve it with roasted vegetables or warm flatbread.\n\nPANTRY NOTE\nStore dried lentils in an airtight container in a cool, dry cupboard. Cooked soup keeps for three days in the refrigerator.",
+  "eval": [
+    { "question": "How long should red lentils simmer?", "evidence": ["twenty minutes"] },
+    { "question": "What temperature is used for the apple crumble?", "evidence": ["180 degrees Celsius"] },
+    { "question": "Which herbs are in the yogurt sauce?", "evidence": ["chopped parsley, mint"] },
+    { "question": "How long does cooked soup keep?", "evidence": ["three days in the refrigerator"] }
+  ]
+}
