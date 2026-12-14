@@ -1,7 +1,5 @@
 # ✦ Lumen — The RAG Cave
 
-> **Hero GIF:** _Add a recording of your cave here._
->
 > **Live demo:** [https://Indhra96.github.io/lumen-rag-cave/](https://Indhra96.github.io/lumen-rag-cave/)
 
 Lumen turns retrieval-augmented generation into an interactive experiment.
