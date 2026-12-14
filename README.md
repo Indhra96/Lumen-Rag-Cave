@@ -2,7 +2,7 @@
 
 > **Hero GIF:** _Add a recording of your cave here._
 >
-> **Live demo:** [https://indhrav-bespoke.github.io/lumen-rag-cave/](https://indhrav-bespoke.github.io/lumen-rag-cave/)
+> **Live demo:** [https://Indhra96.github.io/lumen-rag-cave/](https://Indhra96.github.io/lumen-rag-cave/)
 
 Lumen turns retrieval-augmented generation into an interactive experiment.
 Explore real local embeddings as crystals, tune a retrieval pipeline, and trace
